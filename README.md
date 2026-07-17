@@ -1,1 +1,1 @@
-A selection of the DataCamp Projects I have completed.
+A selection of the DataCamp projects I have completed.
